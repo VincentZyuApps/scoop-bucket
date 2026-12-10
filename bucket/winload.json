@@ -1,18 +1,18 @@
 {
-    "version": "0.2.4-beta.1",
+    "version": "0.2.4-beta.2",
     "description": "Network Load Monitor - nload for Windows/Linux/macOS",
     "homepage": "https://github.com/VincentZyuApps/winload",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VincentZyuApps/winload/releases/download/v0.2.4-beta.1/winload-windows-x86_64-msvc-npcap-v0.2.4-beta.1.exe",
-            "hash": "573bcd0d9da28dc9a11da076db8e8864e068d5cb26e2baaf21657fbe02f2fe31",
-            "bin": [["winload-windows-x86_64-msvc-npcap-v0.2.4-beta.1.exe", "win-nload"]]
+            "url": "https://github.com/VincentZyuApps/winload/releases/download/v0.2.4-beta.2/winload-windows-x86_64-msvc-npcap-v0.2.4-beta.2.exe",
+            "hash": "598daa4ae44a69ed33deb132a6f7c7bfdcf5a0e7226f4c6a168b1f0eaf3500d5",
+            "bin": [["winload-windows-x86_64-msvc-npcap-v0.2.4-beta.2.exe", "win-nload"]]
         },
         "arm64": {
-            "url": "https://github.com/VincentZyuApps/winload/releases/download/v0.2.4-beta.1/winload-windows-aarch64-msvc-npcap-v0.2.4-beta.1.exe",
-            "hash": "06785d30e63240d2e48726670137ac273626d66e999e264f613b5fced7d06e84",
-            "bin": [["winload-windows-aarch64-msvc-npcap-v0.2.4-beta.1.exe", "win-nload"]]
+            "url": "https://github.com/VincentZyuApps/winload/releases/download/v0.2.4-beta.2/winload-windows-aarch64-msvc-npcap-v0.2.4-beta.2.exe",
+            "hash": "a89996ef8ee8279fedd11c9aa76a1581024695c337f0c2be3d0aeb4e69d11594",
+            "bin": [["winload-windows-aarch64-msvc-npcap-v0.2.4-beta.2.exe", "win-nload"]]
         }
     },
     "checkver": {
